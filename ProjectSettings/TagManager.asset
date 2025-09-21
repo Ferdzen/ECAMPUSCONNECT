@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - LimiteCima
+  - LimiteBaixo
+  - LimiteEsquerda
+  - LimiteDireita
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Ground
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Campo
+    uniqueID: 483407985
+    locked: 0
+  - name: Colliders
+    uniqueID: 734036921
+    locked: 0
+  - name: Player
+    uniqueID: 2351744771
+    locked: 0
+  - name: Props
+    uniqueID: 1797592193
+    locked: 0
